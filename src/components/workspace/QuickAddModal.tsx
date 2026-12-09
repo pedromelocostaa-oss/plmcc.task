@@ -128,7 +128,11 @@ export function QuickAddModal({ onClose, defaultTab = "task", defaultStatus = "t
 
   async function submitTask(e: React.FormEvent) {
     e.preventDefault();
-    if (!taskTitle.trim() || !taskProject) return;
+    if (!taskTitle.trim()) return;
+    if (!taskProject) {
+      toast.error("Crie um projeto primeiro (botão + no menu lateral) e escolha-o aqui.");
+      return;
+    }
     try {
       // Save last-used project
       try { localStorage.setItem("hq-last-project", taskProject); } catch {}
