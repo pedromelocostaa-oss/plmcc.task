@@ -861,7 +861,7 @@ export function HomeView() {
   const [sortByPriority, setSortByPriority] = useState(false);
   const [mobileColumn, setMobileColumn] = useState<Task["status"]>("backlog");
   const [showCalendar, setShowCalendar] = useState(false);
-  const [showDesktopCalendar, setShowDesktopCalendar] = useState(true);
+  const [showDesktopCalendar, setShowDesktopCalendar] = useState(false);
   const [calendarView, setCalendarView] = useState<"day" | "week">("day");
   const [calendarExpanded, setCalendarExpanded] = useState(false);
   const [draggedTaskId, setDraggedTaskId] = useState<string | null>(null);
